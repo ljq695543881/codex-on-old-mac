@@ -12,25 +12,18 @@ Codex 的使用额度通常包含在相应的 ChatGPT 计划中，具体支持�
 
 > 该项目不是 OpenAI 官方购买渠道，与本仓库及 OpenAI 没有隶属关系。本仓库没有审计或担保其中的支付、地区切换、Apple ID 或 API 转发方案。请优先使用官方渠道，自行核对服务条款、价格和风险；不要向任何人提供账号密码、验证码、API key 或认证文件。
 
-## 原始分享文字
+## 相关小红书分享
 
-> **15款老Mac安装codex成功**
->
-> 三种方法：
->
-> 1、进入“https://learn.chatgpt.com/docs/app”，选择你需要的版本。如图2
->
-> 2、进入“https://github.com/openai/codex/issues/37070”，选你需要的版本。如图3
->
-> 3、把你的设备信息截图给网页版ChatGPT，问他怎么达成你的需求。
+1. [15款老Mac安装codex成功 - 西瓜6](https://www.xiaohongshu.com/discovery/item/6ae2bb52000000001f00405b)
+2. [15年Intel老mac在老codex用最新6.1的模型 - 西瓜6](https://www.xiaohongshu.com/discovery/item/6af2ed92000000002501fbab)
 
-> 注：以上保留原始经验文字。“图2/图3”沿用原文编号，本仓库没有收到对应原图；可直接点击上面的链接查看页面。
+> 小红书链接可能要求登录或在 App 中打开；页面内容与可用性由原作者和平台维护。
 
-## 对三种方法的核验说明
+## 相关官方核验说明
 
 1. [官方桌面 App 页面](https://learn.chatgpt.com/docs/app)提供当前安装入口，但不是历史版本目录。截至 2026-12-04，页面直接显示的是 Apple Silicon 下载，不应据此假设它能选择任意 Intel 旧版本。
 2. [openai/codex issue #37070](https://github.com/openai/codex/issues/37070)是 Monterey 兼容性记录，不是完整版本列表。报告者记录的最后可启动版本是 26.727.51351（Build 6119），而 26.730.61639（Build 6234）的 Intel x86_64 二进制最低系统已提高到 macOS 13。OpenAI 贡献者解释这是因为 Chrome 不再支持 macOS 12，并给出了官方回退链接；该链接实际指向的 [Intel 官方回退包](https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.715.72359.zip)是 26.715.72359，而不是报告者提到的 26.727。
-3. 可以让网页版 ChatGPT 根据截图制定方案，但上传前务必遮住序列号、Apple ID、用户名、个人路径、API key、认证令牌和会话内容。建议同时提供 macOS 版本、CPU 架构、Codex App 版本/Build、CLI 版本和明确目标。
+3. 如需让网页版 ChatGPT 根据截图制定方案，上传前务必遮住序列号、Apple ID、用户名、个人路径、API key、认证令牌和会话内容。建议同时提供 macOS 版本、CPU 架构、Codex App 版本/Build、CLI 版本和明确目标。
 
 只使用 OpenAI 官方页面、`openai/codex` 官方仓库或 OpenAI 官方静态资源域名提供的文件。不要使用第三方重打包，不关闭 SIP，不绕过签名验证。
 
