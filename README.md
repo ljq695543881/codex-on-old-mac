@@ -4,14 +4,6 @@
 
 > 这不是 OpenAI 官方教程。版本、模型权限和内部变量都可能变化；开始前请重新核对本机和官方来源。
 
-## 获取可使用 Codex 的订阅
-
-Codex 的使用额度通常包含在相应的 ChatGPT 计划中，具体支持范围和价格请先查看 [OpenAI 官方计划与用量说明](https://learn.chatgpt.com/docs/pricing)。
-
-如果想了解在国内订阅 ChatGPT Plus 等计划的社区经验，可以参考第三方项目 [farion1231/Way-to-ChatGPT-Plus](https://github.com/farion1231/Way-to-ChatGPT-Plus)。
-
-> 该项目不是 OpenAI 官方购买渠道，与本仓库及 OpenAI 没有隶属关系。本仓库没有审计或担保其中的支付、地区切换、Apple ID 或 API 转发方案。请优先使用官方渠道，自行核对服务条款、价格和风险；不要向任何人提供账号密码、验证码、API key 或认证文件。
-
 ## 相关小红书分享
 
 1. [15款老Mac安装codex成功 - 西瓜6](https://www.xiaohongshu.com/discovery/item/6ae2bb52000000001f00405b)
@@ -63,3 +55,11 @@ Codex 的使用额度通常包含在相应的 ChatGPT 计划中，具体支持�
 将 `macos-codex-gui-model` 目录复制到 Codex 的 Skills 目录，或直接把 [`PROMPT.md`](PROMPT.md) 发给 ChatGPT。先让它完成第一阶段检查并出报告；确认版本、官方来源、备份和回滚方式后，再授权任何安装或临时接入。
 
 模型可用性以当前账号和 [`model/list`](https://learn.chatgpt.com/docs/app-server#list-models-model-list) 为准，不要把本案例的 `gpt-6.1-sol` 硬编码为“最新模型”。
+
+## 获取可使用 Codex 的订阅
+
+Codex 的使用额度通常包含在相应的 ChatGPT 计划中，具体支持范围和价格请先查看 [OpenAI 官方计划与用量说明](https://learn.chatgpt.com/docs/pricing)。
+
+如果想了解在国内订阅 ChatGPT Plus 等计划的社区经验，可以参考第三方项目 [farion1231/Way-to-ChatGPT-Plus](https://github.com/farion1231/Way-to-ChatGPT-Plus)。
+
+> 该项目不是 OpenAI 官方购买渠道，与本仓库及 OpenAI 没有隶属关系。本仓库没有审计或担保其中的支付、地区切换、Apple ID 或 API 转发方案。请优先使用官方渠道，自行核对服务条款、价格和风险；不要向任何人提供账号密码、验证码、API key 或认证文件。
