@@ -168,8 +168,9 @@ echo "$SHELL"
 - [Codex 发行说明](https://learn.chatgpt.com/docs/changelog)
 - [openai/codex 官方仓库](https://github.com/openai/codex)
 - [Monterey 兼容性 issue #37070](https://github.com/openai/codex/issues/37070)
+- [OpenAI 官方 Intel 回退包：26.715.72359](https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.715.72359.zip)
 
-Issue #37070 是 Monterey 兼容性和官方回退记录，不是完整历史版本目录。只使用 OpenAI 官方页面、`openai/codex` 官方仓库或 OpenAI 官方静态资源域名提供的文件。
+Issue #37070 是 Monterey 兼容性和官方回退记录，不是完整历史版本目录。上面的回退包是特定 Intel 旧 Mac 案例使用的版本，不是通用最新版；下载前仍需核对 macOS、CPU 架构和实际需求。只使用 OpenAI 官方页面、`openai/codex` 官方仓库或 OpenAI 官方静态资源域名提供的文件。
 
 ## 仓库文件
 
